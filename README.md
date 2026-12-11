@@ -1,4 +1,4 @@
-# Modern Musician — Assessment 3
+# Modern Musician 
 
 A full-stack extension of the original Modern Musician HTML, CSS and JavaScript project. The original seven frontend pages and DOM interactions are retained and served by Express.
 
